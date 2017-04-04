@@ -1,5 +1,5 @@
 http://www.gnu.org/software/libtool/manual/html_node/Updating-version-info.html
-  * Finalise human-readable changelog! (ChangeLog)
+  * Finalise human-readable changelog! (`ChangeLog`)
   * Report any important code changes (`NEWS.md`)
   * Bump version in `CMakeLists.txt`
   * Bump version in `configure.ac`
