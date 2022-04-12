@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
+
 # libnfc: Free/Libre Near Field Communication (NFC) Library
 
 Prepared archives, with less development tools required, are available at https://github.com/nfc-tools/libnfc/releases
